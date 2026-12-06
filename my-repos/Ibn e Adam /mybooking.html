@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+    
+     <div class="container headerColor">
+   <nav class="navbar navbar-expand-lg navbar-light ">
+  <a class=" fw-bold px-3 navbar-brand text-success color" href="#"><img width="50px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUJgQ-G5mdYmIHLhdN0lCKp7TCAQRO5IiLqd2I_deZA&s" alt=""> Sahulat</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent ">
+    <ul class="navbar-nav mx-auto ">
+      <li class="nav-item active">
+        <a class="nav-link" href="./index.html">Home <span class="sr-only"></span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="./ProviderListingpage.html">Providers</a>
+      </li>
+  <li class="nav-item ">
+        <a class="nav-link" href="./booking.html">Booking</a>
+      </li>
+       <li class="nav-item">
+        <a class="nav-link" href="./mybooking.html">My Bookings</a>
+      </li>
+    
+  
+    
+    </ul>
+
+        <form class="d-flex" role="search">
+  <select class="form-select me-2" aria-label="Select Service">
+    <option selected>Select Service</option>
+    <option value="home-cleaning">Home Cleaning</option>
+    <option value="plumber">Plumber</option>
+    <option value="tutor">Tutor</option>
+    <option value="electrical">Electrical Services</option>
+    <option value="ac-repair">AC Repair</option>
+    <option value="salon">Salon/Beauty</option>
+  </select>
+  <button class="btn btn-outline-success me-3" type="submit">Search</button>
+  <button type="button" id="themeBtn" class="btn btn-outline-success btn-sm" onclick="toggleTheme()">🌙 Dark</button>
+</form>
+   <!-- <form class="form-inline my-2 my-lg-0">
+     
+      <button class="btn btn-outline-success me-3 my-2 my-sm-0 bggreen border-0 text-white rounded-2" type="submit">Help Center</button>
+    </form> -->
+  </div>
+</nav>
+
+</div>
+
+
+
+
+
+
+
+<div class="container mt-4">
+  <h2 class="fw-bold">My Bookings</h2>
+
+  <div class="booking-card">
+    <img src="https://img.magnific.com/premium-photo/smiling-man-with-arms-crossed-denim-shirt_1295366-183098.jpg?semt=ais_hybrid&w=740&q=80" alt="John">
+    <div class="flex-grow-1">
+      <div class="d-flex justify-content-between">
+        <h5 class="mb-0">John Doe</h5>
+        <span class="badge-pending">Pending</span>
+      </div>
+      <p class="text-muted mb-1">Electrician - Fan Repair</p>
+      <p class="mb-1">📅 7 Dec, 2026 | ⏰ 5:00 PM</p>
+      <p class="mb-1">📍 Gulshan-e-Iqbal, Karachi</p>
+      <p class="fw-bold mb-0">Rs. 800</p>
+    </div>
+  </div>
+
+  <!-- BOOKING 2 -->
+  <div class="booking-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsfZVLHd6kSJ_6t4VvMalZBmkEBIoYtKiZnclYcIM2xw&s" alt="Ahmed">
+    <div class="flex-grow-1">
+      <div class="d-flex justify-content-between">
+        <h5 class="mb-0">Ahmed Khan</h5>
+        <span class="badge-accepted">Accepted</span>
+      </div>
+      <p class="text-muted mb-1">Plumber - Tap Leakage</p>
+      <p class="mb-1">📅 8 Dec, 2026 | ⏰ 3:00 PM</p>
+      <p class="mb-1">📍 North Nazimabad, Karachi</p>
+      <p class="fw-bold mb-0">Rs. 1200</p>
+    </div>
+  </div>
+
+  <!-- BOOKING 3 -->
+  <div class="booking-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2CsMEk5QE4TGiZjnig8x3DIROrFKcS_A4nuJTnT2zOw&s=10" alt="Ayesha">
+    <div class="flex-grow-1">
+      <div class="d-flex justify-content-between">
+        <h5 class="mb-0">Ayesha Salon</h5>
+        <span class="badge-completed">Completed</span>
+      </div>
+      <p class="text-muted mb-1">Salon - Hair Cut at Home</p>
+      <p class="mb-1">📅 2 Dec, 2026 | ⏰ 12:00 PM</p>
+      <p class="mb-1">📍 Clifton, Karachi</p>
+      <p class="fw-bold mb-0">Rs. 1500</p>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+
+
+
+<div class="container">
+
+<footer class="bg-white pt-5 pb-3 border-top">
+  <div class="container">
+    <div class="row gy-4">
+
+      
+      <div class="col-12 col-md-3 text-center text-md-start">
+        <p class="fw-bold text-success"><img width="50px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUJgQ-G5mdYmIHLhdN0lCKp7TCAQRO5IiLqd2I_deZA&s" alt="">Sahulat</p>
+        <p  class="text-secondary small mb-1 justify-content-justify ">We serve services without the wait. Every worker is highly experianced, giving you a instant, readly response in minutes. Perfect for your busy schedule, We ease people by providing them services at home. Book ahead and skip the line today</p>
+        
+      </div>
+
+      
+      <div class="col-12 col-md-3 text-center text-md-start">
+        <h6 class="fw-bold mb-3 text-success">Be Our Friend</h6>
+        <p class="text-secondary small mb-1">3, Season Park, Jakarta</p>
+        <p class="text-secondary small mb-1">support@foodyar.co.id</p>
+        <p class="text-secondary small mb-0">021 - 111 - 2222</p>
+      </div>
+
+      
+      <div class="col-12 col-md-3 text-center text-md-start">
+        <h6 class="fw-bold mb-3 text-success">Be Our Friend</h6>
+        <p class="text-secondary small mb-1">3, Season Park, Jakarta</p>
+        <p class="text-secondary small mb-1">support@foodyar.co.id</p>
+        <p class="text-secondary small mb-0">021 - 111 - 2222</p>
+      </div>
+
+    
+      <div class="  col-12 col-md-3 d-flex flex-row align-items-center align-items-md-start justify-content-center justify-content-md-start gap-3">
+        <a href="#" class="down btn btn-dark d-flex align-items-center justify-content-center ">
+        
+          <span class="fw-semibold">OUR SITE</span>
+        </a>
+        <a href="#" class=" down btn btn-dark d-flex align-items-center justify-content-center ">
+
+          <span class="fw-semibold">OUR SITE</span>
+        </a>
+      </div>
+
+    </div>
+
+    <hr class="mt-4 mb-3">
+    <p class="text-center text-secondary small mb-0">
+      All Rights Reserved tere by Codematics 2022
+    </p>
+  </div>
+
+    </footer>
+</div>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="app.js"></script>
+</body>
+</html>
